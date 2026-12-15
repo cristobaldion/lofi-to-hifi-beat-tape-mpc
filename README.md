@@ -11,7 +11,7 @@ This repository holds the releases only: the plugin is freeware and its source c
 ## Install
 
 - **Plugin Manager (Open MPC):** find LoFi-to-HiFi Beat-Tape in the list (marked "Closed source") and install it.
-- **By hand:** download `lofi-to-hifi-beat-tape-1.1.2-mpc-sdk.zip` from [the latest release](https://github.com/cristobaldion/lofi-to-hifi-beat-tape-mpc/releases/latest), unzip it and copy the folder `Chris (Cristobal) Dion - VST - LoFi-to-HiFi Beat-Tape` into a `VST2 Plugins` folder on one of the MPC's drives.
+- **By hand:** download `lofi-to-hifi-beat-tape-1.3.0-mpc-sdk.zip` from [the latest release](https://github.com/cristobaldion/lofi-to-hifi-beat-tape-mpc/releases/latest), unzip it and copy the folder `Chris (Cristobal) Dion - VST - LoFi-to-HiFi Beat-Tape` into a `VST2 Plugins` folder on one of the MPC's drives.
 
 Needs MPC OS 3.10.1 or later, with Preferences > Enhancements (Beta) > Enable Enhancements and External Plugin Support turned on. Runs on the MPC X, MPC X SE, MPC Live, MPC Live II, MPC One, MPC One+, MPC Key 61, MPC Key 37, Force, MPC Live III and MPC XL (32-bit and 64-bit builds included).
 
